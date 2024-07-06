@@ -2,7 +2,7 @@
 
 
 ## *** General Information ***
-Made by Selin Bacaz, Brandon N., Nathan Rowell, 2024
+Made by Selin Bacaz, B.N., Nathan Rowell. 2024
 
 Both a project for CISC275- Introduction to Software Engineering and a fully functional career assessment quiz... our website takes answers given to questions ranging from multiple choice to open-ended type and uses chatGPT 4 turbo to analyze and give recommendations on the type of industry best suited for the user as well as specific jobs and general information on jobs. 
 
